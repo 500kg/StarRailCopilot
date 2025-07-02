@@ -254,13 +254,13 @@ class GitOverCdnClient:
             return False
         if self.current_commit == self.latest_commit:
             self.logger.info('Already up to date')
-            self.git_reset(keep_changes=keep_changes)
+            # self.git_reset(keep_changes=keep_changes)
             return True
 
         if not self.download_pack():
             return False
         if not self.update_refs():
             return False
-        self.git_reset(keep_changes=keep_changes)
+        # self.git_reset(keep_changes=keep_changes)
         self.logger.info('Update success')
         return True
