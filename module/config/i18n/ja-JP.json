@@ -116,6 +116,7 @@
       "auto": "auto",
       "CN-Official": "CN-Official",
       "CN-Bilibili": "CN-Bilibili",
+      "VN-Official": "VN-Official",
       "OVERSEA-America": "OVERSEA-America",
       "OVERSEA-Asia": "OVERSEA-Asia",
       "OVERSEA-Europe": "OVERSEA-Europe",
@@ -292,6 +293,7 @@
       "Stagnant_Shadow_Blaze": "昇格素材：炎（姫子 / アスター / フック）",
       "Stagnant_Shadow_Scorch": "昇格素材：炎（桂乃芬 / トパーズ&カブ / 帰忘の流離人）",
       "Stagnant_Shadow_Ire": "昇格素材：炎（ホタル / ギャラガー / 椒丘 / 霊砂）",
+      "Stagnant_Shadow_Ashes": "昇格素材：炎（ダリア）",
       "Stagnant_Shadow_Rime": "昇格素材：氷（三月なのか / ヘルタ / ジェパード / ペラ）",
       "Stagnant_Shadow_Icicle": "昇格素材：氷（彦卿 / 鏡流 / ルアン・メェイ）",
       "Stagnant_Shadow_Nectar": "昇格素材：氷（ミーシャ / マダム・ヘルタ）",
@@ -416,6 +418,8 @@
       "name": "DungeonSupport.Character.name",
       "help": "DungeonSupport.Character.help",
       "FirstCharacter": "FirstCharacter",
+      "TheDahlia": "[3.8] ダリア",
+      "Cyrene": "[3.7] キュレネ",
       "Evernight": "[3.6] 長夜月",
       "DanHengPermansorTerrae": "[3.6] 丹恒・騰荒",
       "Hysilens": "[3.5] セイレンス",
@@ -493,8 +497,7 @@
       "Sampo": "サンポ",
       "Tingyun": "停雲",
       "Pela": "ペラ",
-      "Natasha": "ナターシャ",
-      "Cyrene": "キュレネ"
+      "Natasha": "ナターシャ"
     }
   },
   "DungeonStorage": {
@@ -675,7 +678,7 @@
       "help": ""
     },
     "Item_Radiant_Prominence": {
-      "name": "Unknown_Dungeon_Come_From",
+      "name": "昇格素材：炎（ダリア）",
       "help": ""
     },
     "Item_Sea_Siren_Torn_Fin": {
@@ -848,6 +851,8 @@
       "name": "PlannerTarget.Character.name",
       "help": "PlannerTarget.Character.help",
       "_none_": "_none_",
+      "TheDahlia": "[3.8] ダリア",
+      "Cyrene": "[3.7] キュレネ",
       "Evernight": "[3.6] 長夜月",
       "DanHengPermansorTerrae": "[3.6] 丹恒・騰荒",
       "Hysilens": "[3.5] セイレンス",
@@ -925,15 +930,15 @@
       "Sampo": "サンポ",
       "Tingyun": "停雲",
       "Pela": "ペラ",
-      "Natasha": "ナターシャ",
-      "Cyrene": "キュレネ"
+      "Natasha": "ナターシャ"
     },
     "Cone": {
       "name": "PlannerTarget.Cone.name",
       "help": "PlannerTarget.Cone.help",
       "_none_": "_none_",
-      "This_Love_Forever": "キュレネ | 5* 愛はいま永遠に",
+      "This_Love_Forever": "[3.7] キュレネ | 5* 愛はいま永遠に",
       "Though_Worlds_Apart": "[3.6] 丹恒・騰荒 | 5* 万里の山河を越えて",
+      "Never_Forget_Her_Flame": "[3.8] ダリア | 5* 彼女の炎を忘れずに",
       "To_Evernight_Stars": "[3.6] 長夜月 | 5* 長き夜に輝く星へ",
       "Epoch_Etched_in_Golden_Blood": "[3.5] ケリュドラ | 5* 黄金の血で刻む時代",
       "Why_Does_the_Ocean_Sing": "[3.5] セイレンス | 5* 海の歌は何がため",
@@ -1105,8 +1110,8 @@
       "name": "PlannerTarget.Ornament.name",
       "help": "PlannerTarget.Ornament.help",
       "_none_": "_none_",
-      "Divergent_Universe_Within_the_West_Wind": "飾品：（西風の中で）",
-      "Divergent_Universe_Moonlit_Blood": "飾品：（月下朱殷）",
+      "Divergent_Universe_Within_the_West_Wind": "飾品：オンパロス & 天国（西風の中で）",
+      "Divergent_Universe_Moonlit_Blood": "飾品：妖精 & 酩酊（月下朱殷）",
       "Divergent_Universe_Unceasing_Strife": "飾品：拾骨地 & 巨樹（絶えぬ紛争）",
       "Divergent_Universe_Famished_Worker": "飾品：海に沈 & 奇想（飢えた虫卒）",
       "Divergent_Universe_Eternal_Comedy": "飾品：奔狼 & 蓮灯（永遠の喜劇）",
@@ -1116,7 +1121,7 @@
       "Divergent_Universe_Permafrost": "飾品：ベロブルグ & ったサルソット（永久凍土）",
       "Divergent_Universe_Gentle_Words": "飾品：商事会社 & 階差機関（優しい言葉）",
       "Divergent_Universe_Smelted_Heart": "飾品：盗賊 & ウェンワーク（鋼の意志）",
-      "Divergent_Universe_Untoppled_Walls": "飾品：宇宙 & 仙舟 & 妖精 & 酩酊 & オンパロス & 天国（不動の砦）"
+      "Divergent_Universe_Untoppled_Walls": "飾品：宇宙 & 仙舟（不動の砦）"
     },
     "LevelTarget": {
       "name": "PlannerTarget.LevelTarget.name",
@@ -1597,8 +1602,8 @@
     "Dungeon": {
       "name": "Ornament.Dungeon.name",
       "help": "Ornament.Dungeon.help",
-      "Divergent_Universe_Within_the_West_Wind": "飾品：（西風の中で）",
-      "Divergent_Universe_Moonlit_Blood": "飾品：（月下朱殷）",
+      "Divergent_Universe_Within_the_West_Wind": "飾品：オンパロス & 天国（西風の中で）",
+      "Divergent_Universe_Moonlit_Blood": "飾品：妖精 & 酩酊（月下朱殷）",
       "Divergent_Universe_Unceasing_Strife": "飾品：拾骨地 & 巨樹（絶えぬ紛争）",
       "Divergent_Universe_Famished_Worker": "飾品：海に沈 & 奇想（飢えた虫卒）",
       "Divergent_Universe_Eternal_Comedy": "飾品：奔狼 & 蓮灯（永遠の喜劇）",
@@ -1608,7 +1613,7 @@
       "Divergent_Universe_Permafrost": "飾品：ベロブルグ & ったサルソット（永久凍土）",
       "Divergent_Universe_Gentle_Words": "飾品：商事会社 & 階差機関（優しい言葉）",
       "Divergent_Universe_Smelted_Heart": "飾品：盗賊 & ウェンワーク（鋼の意志）",
-      "Divergent_Universe_Untoppled_Walls": "飾品：宇宙 & 仙舟 & 妖精 & 酩酊 & オンパロス & 天国（不動の砦）"
+      "Divergent_Universe_Untoppled_Walls": "飾品：宇宙 & 仙舟（不動の砦）"
     },
     "Team": {
       "name": "Ornament.Team.name",

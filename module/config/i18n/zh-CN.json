@@ -116,6 +116,7 @@
       "auto": "自动检测",
       "CN-Official": "[国服]-官服",
       "CN-Bilibili": "[国服]-B服 ",
+      "VN-Official": "[越南]-官服",
       "OVERSEA-America": "[国际服]-美洲",
       "OVERSEA-Asia": "[国际服]-亚洲",
       "OVERSEA-Europe": "[国际服]-欧洲",
@@ -292,6 +293,7 @@
       "Stagnant_Shadow_Blaze": "晋阶材料：火（姬子 / 艾丝妲 / 虎克）",
       "Stagnant_Shadow_Scorch": "晋阶材料：火（桂乃芬 / 托帕&账账 / 忘归人）",
       "Stagnant_Shadow_Ire": "晋阶材料：火（流萤 / 加拉赫 / 椒丘 / 灵砂）",
+      "Stagnant_Shadow_Ashes": "晋阶材料：火（大丽花）",
       "Stagnant_Shadow_Rime": "晋阶材料：冰（三月七 / 黑塔 / 杰帕德 / 佩拉）",
       "Stagnant_Shadow_Icicle": "晋阶材料：冰（彦卿 / 镜流 / 阮•梅）",
       "Stagnant_Shadow_Nectar": "晋阶材料：冰（米沙 / 大黑塔）",
@@ -416,6 +418,8 @@
       "name": "好友支援角色",
       "help": "选择好友支援角色，未找到则选择默认（第一个）角色\n支援角色不要与队伍中的角色重复，建议置顶好友角色",
       "FirstCharacter": "支援列表第一个角色",
+      "TheDahlia": "[3.8] 大丽花",
+      "Cyrene": "[3.7] 昔涟",
       "Evernight": "[3.6] 长夜月",
       "DanHengPermansorTerrae": "[3.6] 丹恒•腾荒",
       "Hysilens": "[3.5] 海瑟音",
@@ -493,8 +497,7 @@
       "Sampo": "桑博",
       "Tingyun": "停云",
       "Pela": "佩拉",
-      "Natasha": "娜塔莎",
-      "Cyrene": "昔涟"
+      "Natasha": "娜塔莎"
     }
   },
   "DungeonStorage": {
@@ -675,7 +678,7 @@
       "help": ""
     },
     "Item_Radiant_Prominence": {
-      "name": "Unknown_Dungeon_Come_From",
+      "name": "晋阶材料：火（大丽花）",
       "help": ""
     },
     "Item_Sea_Siren_Torn_Fin": {
@@ -848,6 +851,8 @@
       "name": "养成角色",
       "help": "",
       "_none_": "无",
+      "TheDahlia": "[3.8] 大丽花",
+      "Cyrene": "[3.7] 昔涟",
       "Evernight": "[3.6] 长夜月",
       "DanHengPermansorTerrae": "[3.6] 丹恒•腾荒",
       "Hysilens": "[3.5] 海瑟音",
@@ -925,15 +930,15 @@
       "Sampo": "桑博",
       "Tingyun": "停云",
       "Pela": "佩拉",
-      "Natasha": "娜塔莎",
-      "Cyrene": "昔涟"
+      "Natasha": "娜塔莎"
     },
     "Cone": {
       "name": "养成光锥",
       "help": "",
       "_none_": "无",
-      "This_Love_Forever": "昔涟 | 5* 爱如此刻永恒",
+      "This_Love_Forever": "[3.7] 昔涟 | 5* 爱如此刻永恒",
       "Though_Worlds_Apart": "[3.6] 丹恒•腾荒 | 5* 纵然山河万程",
+      "Never_Forget_Her_Flame": "[3.8] 大丽花 | 5* 勿忘她的火焰",
       "To_Evernight_Stars": "[3.6] 长夜月 | 5* 致长夜的星光",
       "Epoch_Etched_in_Golden_Blood": "[3.5] 刻律德菈 | 5* 金血铭刻的时代",
       "Why_Does_the_Ocean_Sing": "[3.5] 海瑟音 | 5* 海洋为何而歌",
@@ -1105,8 +1110,8 @@
       "name": "养成内圈遗器",
       "help": "",
       "_none_": "无",
-      "Divergent_Universe_Within_the_West_Wind": "饰品：（西风丛中）",
-      "Divergent_Universe_Moonlit_Blood": "饰品：（月下朱殷）",
+      "Divergent_Universe_Within_the_West_Wind": "饰品：翁法罗斯 & 天国（西风丛中）",
+      "Divergent_Universe_Moonlit_Blood": "饰品：妖精 & 沉醉（月下朱殷）",
       "Divergent_Universe_Unceasing_Strife": "饰品：拾骨地 & 巨树（纷争不休）",
       "Divergent_Universe_Famished_Worker": "饰品：海域 & 奇想（蠹役饥肠）",
       "Divergent_Universe_Eternal_Comedy": "饰品：奔狼 & 火宫（永恒笑剧）",
@@ -1116,7 +1121,7 @@
       "Divergent_Universe_Permafrost": "饰品：贝洛伯格 & 萨尔索图（百年冻土）",
       "Divergent_Universe_Gentle_Words": "饰品：商业公司 & 差分机（温柔话语）",
       "Divergent_Universe_Smelted_Heart": "饰品：盗贼 & 翁瓦克（浴火钢心）",
-      "Divergent_Universe_Untoppled_Walls": "饰品：太空 & 仙舟 & 妖精 & 沉醉 & 翁法罗斯 & 天国（坚城不倒）"
+      "Divergent_Universe_Untoppled_Walls": "饰品：太空 & 仙舟（坚城不倒）"
     },
     "LevelTarget": {
       "name": "目标等级",
@@ -1597,8 +1602,8 @@
     "Dungeon": {
       "name": "副本名称",
       "help": "",
-      "Divergent_Universe_Within_the_West_Wind": "饰品：（西风丛中）",
-      "Divergent_Universe_Moonlit_Blood": "饰品：（月下朱殷）",
+      "Divergent_Universe_Within_the_West_Wind": "饰品：翁法罗斯 & 天国（西风丛中）",
+      "Divergent_Universe_Moonlit_Blood": "饰品：妖精 & 沉醉（月下朱殷）",
       "Divergent_Universe_Unceasing_Strife": "饰品：拾骨地 & 巨树（纷争不休）",
       "Divergent_Universe_Famished_Worker": "饰品：海域 & 奇想（蠹役饥肠）",
       "Divergent_Universe_Eternal_Comedy": "饰品：奔狼 & 火宫（永恒笑剧）",
@@ -1608,7 +1613,7 @@
       "Divergent_Universe_Permafrost": "饰品：贝洛伯格 & 萨尔索图（百年冻土）",
       "Divergent_Universe_Gentle_Words": "饰品：商业公司 & 差分机（温柔话语）",
       "Divergent_Universe_Smelted_Heart": "饰品：盗贼 & 翁瓦克（浴火钢心）",
-      "Divergent_Universe_Untoppled_Walls": "饰品：太空 & 仙舟 & 妖精 & 沉醉 & 翁法罗斯 & 天国（坚城不倒）"
+      "Divergent_Universe_Untoppled_Walls": "饰品：太空 & 仙舟（坚城不倒）"
     },
     "Team": {
       "name": "打本队伍",

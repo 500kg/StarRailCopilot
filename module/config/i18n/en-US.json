@@ -116,6 +116,7 @@
       "auto": "Auto-detect",
       "CN-Official": "[CN]-Official",
       "CN-Bilibili": "[CN]-Bilibili",
+      "VN-Official": "[VN]-Official",
       "OVERSEA-America": "[OVERSEA]-America",
       "OVERSEA-Asia": "[OVERSEA]-Asia",
       "OVERSEA-Europe": "[OVERSEA]-Europe",
@@ -292,6 +293,7 @@
       "Stagnant_Shadow_Blaze": "Ascension: Fire (Himeko / Asta / Hook)",
       "Stagnant_Shadow_Scorch": "Ascension: Fire (Guinaifen / Topaz & Numby / Fugue)",
       "Stagnant_Shadow_Ire": "Ascension: Fire (Firefly / Gallagher / Jiaoqiu / Lingsha)",
+      "Stagnant_Shadow_Ashes": "Ascension: Fire (The Dahlia)",
       "Stagnant_Shadow_Rime": "Ascension: Ice (March 7th / Herta / Gepard / Pela)",
       "Stagnant_Shadow_Icicle": "Ascension: Ice (Yanqing / Jingliu / Ruan Mei)",
       "Stagnant_Shadow_Nectar": "Ascension: Ice (Misha / The Herta)",
@@ -416,6 +418,8 @@
       "name": "Support Character",
       "help": "Select a friend support character, if not found, select the default (first) role\nSupport character should not be the same as the character in the team, recommended to prioritize friends.",
       "FirstCharacter": "First Character",
+      "TheDahlia": "[3.8] The Dahlia",
+      "Cyrene": "[3.7] Cyrene",
       "Evernight": "[3.6] Evernight",
       "DanHengPermansorTerrae": "[3.6] Dan Heng • Permansor Terrae",
       "Hysilens": "[3.5] Hysilens",
@@ -493,8 +497,7 @@
       "Sampo": "Sampo",
       "Tingyun": "Tingyun",
       "Pela": "Pela",
-      "Natasha": "Natasha",
-      "Cyrene": "Cyrene"
+      "Natasha": "Natasha"
     }
   },
   "DungeonStorage": {
@@ -675,7 +678,7 @@
       "help": ""
     },
     "Item_Radiant_Prominence": {
-      "name": "Unknown_Dungeon_Come_From",
+      "name": "Ascension: Fire (The Dahlia)",
       "help": ""
     },
     "Item_Sea_Siren_Torn_Fin": {
@@ -848,6 +851,8 @@
       "name": "Character",
       "help": "",
       "_none_": "None",
+      "TheDahlia": "[3.8] The Dahlia",
+      "Cyrene": "[3.7] Cyrene",
       "Evernight": "[3.6] Evernight",
       "DanHengPermansorTerrae": "[3.6] Dan Heng • Permansor Terrae",
       "Hysilens": "[3.5] Hysilens",
@@ -925,15 +930,15 @@
       "Sampo": "Sampo",
       "Tingyun": "Tingyun",
       "Pela": "Pela",
-      "Natasha": "Natasha",
-      "Cyrene": "Cyrene"
+      "Natasha": "Natasha"
     },
     "Cone": {
       "name": "Cone",
       "help": "",
       "_none_": "None",
-      "This_Love_Forever": "Cyrene | 5* This Love, Forever",
+      "This_Love_Forever": "[3.7] Cyrene | 5* This Love, Forever",
       "Though_Worlds_Apart": "[3.6] Dan Heng • Permansor Terrae | 5* Though Worlds Apart",
+      "Never_Forget_Her_Flame": "[3.8] The Dahlia | 5* Never Forget Her Flame",
       "To_Evernight_Stars": "[3.6] Evernight | 5* To Evernight's Stars",
       "Epoch_Etched_in_Golden_Blood": "[3.5] Cerydra | 5* Epoch Etched in Golden Blood",
       "Why_Does_the_Ocean_Sing": "[3.5] Hysilens | 5* Why Does the Ocean Sing",
@@ -1105,8 +1110,8 @@
       "name": "Ornament",
       "help": "",
       "_none_": "None",
-      "Divergent_Universe_Within_the_West_Wind": "Ornament:  (Within the West Wind)",
-      "Divergent_Universe_Moonlit_Blood": "Ornament:  (Moonlit Blood)",
+      "Divergent_Universe_Within_the_West_Wind": "Ornament: Amphoreus & Tengoku (Within the West Wind)",
+      "Divergent_Universe_Moonlit_Blood": "Ornament: Arcadia & Revelry (Moonlit Blood)",
       "Divergent_Universe_Unceasing_Strife": "Ornament: Bone Collection & Giant Tree (Unceasing Strife)",
       "Divergent_Universe_Famished_Worker": "Ornament: Sunken Seas & Wondrous (Famished Worker)",
       "Divergent_Universe_Eternal_Comedy": "Ornament: Running Wolves & Lantern (Eternal Comedy)",
@@ -1116,7 +1121,7 @@
       "Divergent_Universe_Permafrost": "Ornament: Belobog & Salsotto (Permafrost)",
       "Divergent_Universe_Gentle_Words": "Ornament: Commercial Enterprise & Differentiator (Gentle Words)",
       "Divergent_Universe_Smelted_Heart": "Ornament: Banditry & Vonwacq (Smelted Heart)",
-      "Divergent_Universe_Untoppled_Walls": "Ornament: Space & Ageless Fleet & Arcadia & Revelry & Amphoreus & Tengoku (Untoppled Walls)"
+      "Divergent_Universe_Untoppled_Walls": "Ornament: Space & Ageless Fleet (Untoppled Walls)"
     },
     "LevelTarget": {
       "name": "Target Level",
@@ -1597,8 +1602,8 @@
     "Dungeon": {
       "name": "Dungeon Name",
       "help": "",
-      "Divergent_Universe_Within_the_West_Wind": "Ornament:  (Within the West Wind)",
-      "Divergent_Universe_Moonlit_Blood": "Ornament:  (Moonlit Blood)",
+      "Divergent_Universe_Within_the_West_Wind": "Ornament: Amphoreus & Tengoku (Within the West Wind)",
+      "Divergent_Universe_Moonlit_Blood": "Ornament: Arcadia & Revelry (Moonlit Blood)",
       "Divergent_Universe_Unceasing_Strife": "Ornament: Bone Collection & Giant Tree (Unceasing Strife)",
       "Divergent_Universe_Famished_Worker": "Ornament: Sunken Seas & Wondrous (Famished Worker)",
       "Divergent_Universe_Eternal_Comedy": "Ornament: Running Wolves & Lantern (Eternal Comedy)",
@@ -1608,7 +1613,7 @@
       "Divergent_Universe_Permafrost": "Ornament: Belobog & Salsotto (Permafrost)",
       "Divergent_Universe_Gentle_Words": "Ornament: Commercial Enterprise & Differentiator (Gentle Words)",
       "Divergent_Universe_Smelted_Heart": "Ornament: Banditry & Vonwacq (Smelted Heart)",
-      "Divergent_Universe_Untoppled_Walls": "Ornament: Space & Ageless Fleet & Arcadia & Revelry & Amphoreus & Tengoku (Untoppled Walls)"
+      "Divergent_Universe_Untoppled_Walls": "Ornament: Space & Ageless Fleet (Untoppled Walls)"
     },
     "Team": {
       "name": "Dungeon Team",
