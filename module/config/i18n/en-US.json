@@ -213,6 +213,14 @@
     "OnePushConfig": {
       "name": "Error notify config",
       "help": "When Alas cannot handle exception, send a message through Onepush. Configuration document: \nhttps://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Onepush-configuration-%5BEN%5D"
+    },
+    "TaskEndWebhookEnable": {
+      "name": "Task-end Webhook",
+      "help": "Send a Feishu/Lark summary after all scheduled tasks complete (independent from Onepush). Includes Trailblaze Power, Daily Activity, Relic count, Stellar Jade, Credits."
+    },
+    "TaskEndWebhookURL": {
+      "name": "Feishu Webhook URL",
+      "help": "Feishu custom bot webhook URL. Leave empty to disable."
     }
   },
   "Optimization": {

@@ -213,6 +213,14 @@
     "OnePushConfig": {
       "name": "错误推送设置",
       "help": "发生无法处理的异常后，使用 Onepush 推送一条错误信息。配置方法见文档：https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Onepush-configuration-%5BCN%5D"
+    },
+    "TaskEndWebhookEnable": {
+      "name": "任务结束 Webhook",
+      "help": "所有调度任务完成后，通过飞书 Webhook 发送一条汇总消息（与 Onepush 独立）。汇总包含开拓力、活跃度、遗器数量、星琼、信用点等信息。"
+    },
+    "TaskEndWebhookURL": {
+      "name": "飞书 Webhook URL",
+      "help": "飞书自定义机器人的 Webhook 地址，留空则不发送。"
     }
   },
   "Optimization": {

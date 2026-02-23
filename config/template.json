@@ -19,7 +19,9 @@
       "Restart": "game",
       "SaveError": true,
       "ScreenshotLength": 1,
-      "OnePushConfig": "provider: null"
+      "OnePushConfig": "provider: null",
+      "TaskEndWebhookEnable": false,
+      "TaskEndWebhookURL": ""
     },
     "Optimization": {
       "ScreenshotInterval": 0.2,

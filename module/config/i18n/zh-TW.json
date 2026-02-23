@@ -213,6 +213,14 @@
     "OnePushConfig": {
       "name": "錯誤推送設定",
       "help": "發生無法處理的異常後，使用 Onepush 推送错误消息。設定參考文檔：https://github.com/LmeSzinc/AzurLaneAutoScript/wiki/Onepush-configuration-%5BCN%5D"
+    },
+    "TaskEndWebhookEnable": {
+      "name": "任務結束 Webhook",
+      "help": "所有調度任務完成後，透過飛書 Webhook 發送一條彙總訊息（與 Onepush 獨立）。彙總包含開拓力、活躍度、遺器數量、星瓊、信用點等資訊。"
+    },
+    "TaskEndWebhookURL": {
+      "name": "飛書 Webhook URL",
+      "help": "飛書自訂機器人的 Webhook 網址，留空則不發送。"
     }
   },
   "Optimization": {

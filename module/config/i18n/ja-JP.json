@@ -213,6 +213,14 @@
     "OnePushConfig": {
       "name": "Error.OnePushConfig.name",
       "help": "Error.OnePushConfig.help"
+    },
+    "TaskEndWebhookEnable": {
+      "name": "タスク終了 Webhook",
+      "help": "全タスク完了後、Feishu Webhook でサマリーを送信（Onepush と独立）。開拓力・活躍度・遺器数・星瓊・クレジットを含む。"
+    },
+    "TaskEndWebhookURL": {
+      "name": "Feishu Webhook URL",
+      "help": "Feishu カスタムボットの Webhook URL。空の場合は送信しない。"
     }
   },
   "Optimization": {

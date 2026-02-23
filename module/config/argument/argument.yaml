@@ -82,6 +82,10 @@ Error:
     type: textarea
     mode: yaml
     value: 'provider: null'
+  TaskEndWebhookEnable: false
+  TaskEndWebhookURL:
+    value: ''
+    valuetype: str
 Optimization:
   ScreenshotInterval: 0.3
   CombatScreenshotInterval: 1.0

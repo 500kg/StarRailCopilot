@@ -11,6 +11,7 @@ from module.config.deep import deep_get, deep_set
 from module.exception import *
 from module.logger import logger, save_error_log
 from module.notify import handle_notify
+from module.notify.webhook import send_task_summary_webhook
 
 
 class AzurLaneAutoScript:
@@ -24,6 +25,8 @@ class AzurLaneAutoScript:
         # Failure count of tasks
         # Key: str, task name, value: int, failure count
         self.failure_record = {}
+        # Whether any real task has completed in this scheduling cycle
+        self._has_task_run = False
 
     @cached_property
     def config(self):
@@ -205,6 +208,19 @@ class AzurLaneAutoScript:
             if task.next_run > datetime.now():
                 logger.info(f'Wait until {task.next_run} for task `{task.command}`')
                 self.is_first_task = False
+
+                # Send task summary webhook when all tasks done
+                if self._has_task_run:
+                    if getattr(self.config, 'Error_TaskEndWebhookEnable', False):
+                        url = getattr(self.config, 'Error_TaskEndWebhookURL', '') or ''
+                        if url:
+                            send_task_summary_webhook(
+                                url=url,
+                                config=self.config,
+                                config_name=self.config_name,
+                            )
+                    self._has_task_run = False
+
                 method = self.config.Optimization_WhenTaskQueueEmpty
                 if method == 'close_game':
                     logger.info('Close game during wait')
@@ -311,6 +327,8 @@ class AzurLaneAutoScript:
             success = self.run(inflection.underscore(task))
             logger.info(f'Scheduler: End task `{task}`')
             self.is_first_task = False
+            if success:
+                self._has_task_run = True
 
             # Check failures
             failed = deep_get(self.failure_record, keys=task, default=0)

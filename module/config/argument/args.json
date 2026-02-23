@@ -123,6 +123,14 @@
         "type": "textarea",
         "value": "provider: null",
         "mode": "yaml"
+      },
+      "TaskEndWebhookEnable": {
+        "type": "checkbox",
+        "value": false
+      },
+      "TaskEndWebhookURL": {
+        "type": "input",
+        "value": ""
       }
     },
     "Optimization": {
